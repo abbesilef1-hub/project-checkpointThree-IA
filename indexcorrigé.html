@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=320, initial-scale=1">
+<title>Carte de Pricing</title>
+<style>
+body {
+  background: #f5f6fa;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 40px 0;
+}
+
+.pricing {
+  width: 340px;
+  margin: 40px auto;
+  background-color: #fff;
+  box-shadow: 0 6px 32px rgba(44,62,80,0.09), 0 1.5px 6px rgba(52,73,94,0.08);
+  padding: 32px 28px 24px;
+  text-align: center;
+  border-radius: 18px;
+  transition: box-shadow 0.2s;
+}
+.pricing:hover {
+  box-shadow: 0 12px 40px rgba(44,62,80,0.16), 0 3px 12px rgba(52,73,94,0.19);
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #223;
+  margin-bottom: 10px;
+  letter-spacing: 0.4px;
+}
+
+.price {
+  font-size: 20px;
+  color: #10b36b;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.features {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 22px;
+}
+
+.features li {
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 15px;
+}
+.features li:last-child {
+  border-bottom: none;
+}
+
+.btn {
+  background: linear-gradient(90deg, #246bfd 0%, #0a4ece 100%);
+  color: #fff;
+  padding: 12px 0;
+  width: 100%;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 1.5px 6px rgba(36,107,253,0.13);
+  transition: background 0.18s, transform 0.16s;
+}
+.btn:hover, .btn:focus {
+  background: linear-gradient(90deg, #194ea5 0%, #072e65 100%);
+  transform: translateY(-2px) scale(1.025);
+  outline: none;
+}
+</style>
+</head>
+<body>
+
+<div class="pricing">
+  <h2 class="title">Forfait de base</h2>
+  <p class="price">9,99&nbsp;€/mois</p>
+  <ul class="features">
+    <li>1 Go de stockage</li>
+    <li>Assistance de base</li>
+    <li>Toutes les fonctionnalités principales</li>
+  </ul>
+  <button class="btn">Démarrer l'essai</button>
+</div>
+
+</body>
+</html>
